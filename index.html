@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="shortcut icon" href="./images/favicon.svg" type="image/svg">
+    <title>Rating Food |</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="header">
+    <a href="" class="header__logo">
+        <img src="./images/logo__image.svg" alt="logo" class="header__logo--image">
+        Rating Food
+    </a>
+    <nav class="navigation">
+        <li class="navigation__item"><a href="#cover" class="navigation__link">Главная</a></li>
+        <li class="navigation__item"><a href="#story" class="navigation__link">История</a></li>
+        <li class="navigation__item"><a href="#places" class="navigation__link">Заведения</a></li>
+        <li class="navigation__item"><a href="#reviews" class="navigation__link">Отзывы</a></li>
+        <li class="navigation__item"><a href="#top" class="navigation__link">Топ</a></li>
+        <li class="navigation__item"><a href="#contacts" class="navigation__link">Реклама</a></li>
+    </nav>
+</header>
+<section class="cover">
+    <div class="cover__text">
+        <h1>Рейтинг заведений Ростова-на-Дону</h1>
+        <p>Лучшие места города в одном месте. Ознакомьтесь с мнением других людей о месте, которое вы хотите посетить.</p>
+        <a href="#top" class="cover__top">Топ</a>
+        <a href="#places" class="cover__places">Заведения</a>
+    </div>
+</section>
+<section class="story reval" id="story">
+    <div class="container">
+        <div class="story__text">
+            <h2>История общепита г.Ростова-на-Дону</h2>
+            <p>Гастрономическая культура Ростова развивалась... От куска батона с колбасой - до изысканных блюд с заграничными продуктами</p>
+        </div>
+        <div class="story__carousel">
+            <div class="carousel__track">
+                <div class="carousel__item">
+                    <img src="./images/story1.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story2.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story3.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story4.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story5.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story6.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story7.png" alt="">
+                </div>
+                <div class="carousel__item">
+                    <img src="./images/story8.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="places reveal" id="places">
+    <div class="container">
+        <h2>Заведения</h2>
+        <div class="buttons">
+            <button onclick="slide(0,'places')">Фастфуд</button>
+            <button onclick="slide(1,'places')">Кафе</button>
+            <button onclick="slide(2,'places')">Рестораны</button>
+        </div>
+        <div class="slider" id="places">
+            <div class="track">
+                <div class="slide">
+                    <div class="cards">
+                        <div class="card">
+                            <img src="./images/places3.jfif">
+                            <div class="card-body">
+                                <h4>Шаурма №1</h4>
+                                <div class="rating">⭐⭐⭐⭐☆</div>
+                                <p>Средний чек: 300₽</p>
+                                <p>Быстрый и вкусный перекус</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="./images/places4.jfif">
+                            <div class="card-body">
+                                <h4>Вкусно и точка</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 456₽</p>
+                                <p>Бессмертная классика, быстро и дешево</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="./images/places5.jfif">
+                            <div class="card-body">
+                                <h4>KFC | Rostics</h4>
+                                <div class="rating">⭐⭐⭐⭐☆</div>
+                                <p>Средний чек: 390₽</p>
+                                <p>Любителям курицы очень зайдет</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="cards">
+                        <div class="card">
+                            <img src="./images/places2.jfif">
+                            <div class="card-body">
+                                <h4>Urban Cafe</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 900₽</p>
+                                <p>Современное уютное кафе</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="./images/places6.jfif">
+                            <div class="card-body">
+                                <h4>Колючка</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 800₽</p>
+                                <p>Веганское меню и никакого мяса</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="cards">
+                        <div class="card">
+                            <img src="./images/places8.jfif">
+                            <div class="card-body">
+                                <h4>Ресторан Дон</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 2000₽</p>
+                                <p>Премиум кухня и сервис</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="./images/places1.jfif">
+                            <div class="card-body">
+                                <h4>Magadan</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 2240₽</p>
+                                <p>Персонал высшего уровня и еда из заграничных продуктов</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="reviews reveal" id="reviews">
+    <div class="container">
+        <h2>Отзывы</h2>
+        <div class="cafe">
+            <div class="card">
+                <img src="./images/places3.jfif">
+                <div class="card-body">
+                    <h4>Шаурма №1</h4>
+                    <div class="rating">⭐⭐⭐⭐☆</div>
+                    <p>Средний чек: 300₽</p>
+                    <p>Быстрый и вкусный перекус</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>🔥 Очень вкусно! Приготовили быстро, торопились на собрание</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>Понравилось место, внутри все аккуратно и детям зашло</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>Было бы все на 5, но очень большая очередь была</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./images/places4.jfif">
+                <div class="card-body">
+                    <h4>Вкусно и точка</h4>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>Средний чек: 456₽</p>
+                    <p>Бессмертная классика, быстро и дешево</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>🔥 Очень вкусно! Приготовили быстро, торопились на собрание</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>Понравилось место, внутри все аккуратно и детям зашло</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>Было бы все на 5, но очень большая очередь была</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./images/places5.jfif">
+                <div class="card-body">
+                    <h4>KFC | Rostics</h4>
+                    <div class="rating">⭐⭐⭐⭐☆</div>
+                    <p>Средний чек: 390₽</p>
+                    <p>Любителям курицы очень зайдет</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>🔥 Очень вкусно! Приготовили быстро, торопились на собрание</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>Понравилось место, внутри все аккуратно и детям зашло</p>
+                </div>
+            </div>
+            <div class="review">
+                <img src="./images/person.png" alt="" class="review__person">
+                <div class="reviews__text">
+                    <p>Было бы все на 5, но очень большая очередь была</p>
+                </div>
+            </div>
+        </div>
+        <div class="fastfood"></div>
+        <div class="restoraunt"></div>
+    </div>
+</section>
+<section class="top reveal" id="top">
+    <div class="container">
+        <h2>Топ</h2>
+        <p>🥇 Magadan</p>
+        <div class="card">
+                            <img src="./images/places1.jfif">
+                            <div class="card-body">
+                                <h4>Magadan</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 2240₽</p>
+                                <p>Персонал высшего уровня и еда из заграничных продуктов</p>
+                            </div>
+                        </div>
+        <p>🥈 Urban Cafe</p>
+        <div class="card">
+                            <img src="./images/places2.jfif">
+                            <div class="card-body">
+                                <h4>Urban Cafe</h4>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                                <p>Средний чек: 900₽</p>
+                                <p>Современное уютное кафе</p>
+                            </div>
+                        </div>
+        <p>🥉 Шаурма №1</p>
+        <div class="card">
+                            <img src="./images/places3.jfif">
+                            <div class="card-body">
+                                <h4>Шаурма №1</h4>
+                                <div class="rating">⭐⭐⭐⭐☆</div>
+                                <p>Средний чек: 300₽</p>
+                                <p>Быстрый и вкусный перекус</p>
+                            </div>
+                        </div>
+    </div>
+</section>
+<section class="advertising reveal" id="advertising">
+    <div class="container">
+        <h2>Закажите рекламу у нас</h2>
+        <form>
+            <input placeholder="Имя">
+            <input placeholder="Email">
+            <textarea placeholder="Сообщение"></textarea>
+            <button>Отправить</button>
+        </form>
+    </div>
+</section>
+<footer class="footer">
+    <p>© 2026 Rating Food</p>
+</footer>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
